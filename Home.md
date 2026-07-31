@@ -16,7 +16,7 @@ To edit a markdown table in this guide, the recommended workflow is as follows:
 1. Copy the plain text representation of the table in the GitHub page to your clipboard.
 2. Go to https://www.tablesgenerator.com/markdown_tables
 3. Select **File > Paste table data** and make your edits through the website's interface. 
-4. Once you are done making edits, click "Generate" and copy the output to your clipboard. 
+4. Once you are done making edits, click **Generate** and copy the output to your clipboard. 
 5. Paste the plain text representation of the updated table back into the GitHub page and click save.
 
 ## Uploading Files
