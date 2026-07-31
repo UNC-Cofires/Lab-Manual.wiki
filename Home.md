@@ -10,7 +10,7 @@ Shoutout to the [Reed Group](https://reedgroup.github.io/intro.html#) at Cornell
 
 Members of the [UNC-Cofires](https://github.com/UNC-Cofires) GitHub organization page can edit and add to this guide. Most of the pages in this guide are written in Markdown. See this [cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) and other online resources for the basics of Markdown syntax. To edit an existing page or to add a new one, click on the appropriate buttons in GitHub's online interface. There should be no need to clone the repository to your local computer. 
 
-## Editing Tables
+## Editing Markdown Tables
 
 To edit a markdown table in this guide, the recommended workflow is as follows: 
 1. Copy the plain text representation of the table in the GitHub page to your clipboard.
@@ -18,6 +18,5 @@ To edit a markdown table in this guide, the recommended workflow is as follows:
 3. Select **File > Paste table data** and make your edits through the website's interface. 
 4. Once you are done making edits, click "Generate" and copy the output to your clipboard. 
 5. Paste the plain text representation of the updated table back into the GitHub page and click save.
-
 
 ## Uploading Files
