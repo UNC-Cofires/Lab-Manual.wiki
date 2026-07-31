@@ -8,4 +8,4 @@ Disclaimer: The views and opinions expressed in this guide are those of the auth
 
 # Contributing to this guide
 
-Once you are a member of the [UNC-Cofires](https://github.com/UNC-Cofires) page, you will have the ability to edit and add to this guide. Most of the pages are written in Markdown.
+Members of the [UNC-Cofires](https://github.com/UNC-Cofires) GitHub organization page can edit and add to this guide. Most of the pages in this guide are written in Markdown. See this [cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) and other online resources for the basics of Markdown syntax. To edit a page or add a new one, click on the appropriate buttons in GitHub's online interface. There should be no need to clone the repository to your local computer. 
