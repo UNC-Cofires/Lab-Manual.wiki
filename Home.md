@@ -4,7 +4,7 @@ Welcome to our lab manual! The purpose of this guide is to help new students and
 
 Shoutout to the [Reed Group](https://reedgroup.github.io/intro.html#) at Cornell for creating a lab manual that served as a template for this guide!
 
-While this guide is primarily written for graduate students and post docs, some of the information included herein may also be of use to other groups such as undergraduate researchers in the lab. 
+While this document is primarily written for graduate students and post docs, some of the information included herein may also be of use to other groups such as undergraduate researchers in the lab. 
 
 **Disclaimer:** The views and opinions expressed in this guide are those of the authors and do not necessarily reflect the views or positions of IRMII, the University of North Carolina at Chapel Hill, or any other affiliated organizations. 
 
