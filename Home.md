@@ -20,3 +20,5 @@ To edit a markdown table in this guide, the recommended workflow is as follows:
 5. Paste the plain text representation of the updated table back into the GitHub page and click save.
 
 ## Uploading Files
+
+To upload a file (e.g., a PDF of a paper not available online) click on the [Code tab](https://github.com/UNC-Cofires/Lab-Manual) of this repository and navigate into the appropriate subfolder. Once you're in the correct folder, use the dropdown menu to select **Add File > Upload Files**. If you would like to create a new subfolder, select **Add File > Create New File** and include the full path in your file name (e.g., "Lab-Manual/files/new_folder/README.md"). GitHub should recognize the "/" character and will create the desired directory structure. 
