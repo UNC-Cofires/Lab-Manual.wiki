@@ -10,7 +10,9 @@ While this document is primarily written for graduate students and post docs, so
 
 # Contributing to this guide
 
-Members of the [UNC-Cofires](https://github.com/UNC-Cofires) GitHub organization page can edit and add to this guide. Most of the pages in this guide are written in Markdown. See this [cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) and other online resources for the basics of Markdown syntax. To edit an existing page or to add a new one, click on the appropriate buttons in GitHub's online interface. There should be no need to clone the repository to your local computer. 
+Members of the [UNC-Cofires](https://github.com/UNC-Cofires) GitHub organization page can edit and add to this guide. To become a member, please send an email to Jovana Ivezic (jive@unc.edu) with your GitHub username and a brief note stating that you would like to contribute to the lab manual. 
+
+Most of the pages in this guide are written in Markdown. See this [cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) and other online resources for the basics of Markdown syntax. To edit an existing page or to add a new one, click on the appropriate buttons in GitHub's online interface. There should be no need to clone the repository to your local computer. 
 
 ## Editing Markdown Tables
 
